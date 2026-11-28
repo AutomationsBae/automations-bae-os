@@ -1,85 +1,31 @@
-# AIS-OS Intake
+# Automations Bae OS Intake
 
-This is the source-of-truth file for your AIOS. Fill it in by typing, voice-pasting (Wispr Flow / OS dictation), or running `/onboard` for a guided conversation. Whichever mode, this file is what `/onboard` reads to scaffold your Day-1 setup.
+Preloaded on 2026-11-28 from Chenell’s supplied profile and existing direction. Refresh only missing or changed facts. Preserve the standing approval rules in AGENTS.md and CLAUDE.md.
 
-**Hard cap: 7 questions.** Each answerable in under 60 seconds. Don't overthink — you can edit and re-run `/onboard` any time.
+## Q1 — Who are you, what do you sell, who do you serve?
 
----
+Chenell Moniq’ue Jones, Automations Bae. Automation Exit Strategist helping business owners create automated income and businesses that run without them. Offers: GHL systems, AI agents, industry Business-in-a-Box builds, hosted Shamaine.ai platform, Agents N A Box marketplace, and AMC education. See context/about-me.md and context/about-business.md.
 
-## Q1 — Who are you, what do you sell, who do you sell it to?
+## Q2 — Raw writing samples
 
-Identity, offer, ICP. One paragraph each is fine.
+Brand voice and user-supplied signature phrases are in references/voice.md. Raw recent email/post samples are still needed; existing brand phrases are not a substitute for full samples. Do not fabricate them or overwrite the approved guidance.
 
-```
-[Your answer here]
-```
+## Q3 — Priorities
 
----
+Launch Agents N A Box; complete clean QA and documented delivery; turn approved content and AMC education into consistent leads. See context/priorities.md. Confirm dates and targets.
 
-## Q2 — Paste 1-2 things you've written recently. Don't edit them.
+## Q4 — Revenue and tracking
 
-An email, a LinkedIn post, a DM, a doc — anything that sounds like you when you're not trying. **Paste verbatim.** Do not type these mid-conversation with Claude — chat-shaped samples are worse than no samples (voice contamination).
+GHL and Skool are known sales platforms. Exact payment processor, reporting source, and live access require verification. See connections.md and context/offers.md.
 
-```
-[Sample 1 — paste raw]
-```
+## Q5 — Communications
 
-```
-[Sample 2 — paste raw]
-```
+Gmail / Google Workspace, GHL customer messaging, Instagram, and Skool. GHL and Google calendars are known scheduling tools. Confirm active account and calendar scope before connecting. Always draft emails first and wait for approval.
 
----
+## Q6 — Meetings and documents
 
-## Q3 — What are your 2-3 biggest priorities for the next 90 days?
+Zoom, Fathom, Google Drive, and ChatGPT files are known tools. Exact recording and document folders need selection. Do not scan all accounts or import private records by default.
 
-Quarterly priorities. Not yearly aspirations. Things that, if not done by July, would make you say "I wasted Q2."
+## Q7 — Manual bottleneck and task system
 
-```
-1. [Priority 1]
-2. [Priority 2]
-3. [Priority 3]
-```
-
----
-
-## Q4 — Where does revenue actually land, and where is it tracked?
-
-Multiple answers OK. Stripe? Skool? GoHighLevel? QuickBooks? A spreadsheet?
-
-```
-[Your answer here]
-```
-
----
-
-## Q5 — Where do you talk to customers, your team, and the outside world day-to-day?
-
-Email (which one — Gmail / Outlook)? Slack? Teams? DMs (Skool / Discord / iMessage)? Phone?
-
-```
-[Your answer here]
-```
-
----
-
-## Q6 — Where do meeting recordings, notes, and important docs live?
-
-Granola? Otter? Fireflies? Google Drive? Notion? Dropbox? A folder on your desktop you keep meaning to organize?
-
-```
-[Your answer here]
-```
-
----
-
-## Q7 — What's the one task that eats your week, and where do you currently track work?
-
-The single biggest time-suck or recurring drudgery. Plus where tasks/projects live (ClickUp / Asana / Linear / Notion / a notebook).
-
-```
-[Your answer here]
-```
-
----
-
-When this file is filled, run `/onboard` (or re-run it) and the wizard will scaffold your Day-1 file set: `context/`, `references/voice.md`, populated `connections.md`, and a filled `CLAUDE.md`.
+Repeated snapshot builds, QA, onboarding handoffs, and script production are improvement candidates. ClickUp is a known project tool. Confirm which bottleneck currently consumes the most time and the canonical task source before designing an automation.

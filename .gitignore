@@ -7,3 +7,10 @@ node_modules/
 .claude/settings.local.json
 audits/
 brainstorms/
+
+# Local brain runtime and private exports
+apps/3d-brain/
+.env.*
+!.env.example
+private/
+exports/

@@ -1,0 +1,60 @@
+{
+  "name": "Automations Bae Brain",
+  "port": 4640,
+  "sources": [
+    {
+      "id": "business",
+      "label": "Business & Strategy",
+      "paths": [
+        "context/about-me.md",
+        "context/about-business.md",
+        "context/priorities.md",
+        "context/projects.md"
+      ],
+      "color": "#1B4D6D"
+    },
+    {
+      "id": "offers",
+      "label": "Offers & Revenue",
+      "paths": [
+        "context/offers.md"
+      ],
+      "color": "#D4AF37"
+    },
+    {
+      "id": "operations",
+      "label": "Operations & Delivery",
+      "paths": [
+        "context/operations.md"
+      ],
+      "color": "#B87333"
+    },
+    {
+      "id": "content",
+      "label": "Content & Education",
+      "paths": [
+        "context/content.md"
+      ],
+      "color": "#E0A17A"
+    },
+    {
+      "id": "brand",
+      "label": "Brand & Frameworks",
+      "paths": [
+        "references/voice.md",
+        "references/brand.md",
+        "references/3ms-framework.md"
+      ],
+      "color": "#C0C0C0"
+    },
+    {
+      "id": "decisions",
+      "label": "Decisions",
+      "paths": [
+        "decisions"
+      ],
+      "color": "#F4E9D1",
+      "staleDays": null
+    }
+  ]
+}

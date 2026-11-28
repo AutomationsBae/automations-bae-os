@@ -1,0 +1,8 @@
+/* Automations Bae theme; layered over the upstream renderer. */
+:root { --bg:#0E132B; --panel:rgba(14,19,43,.94); --panel-solid:#10244D; --text:#F4E9D1; --muted:#C0C0C0; --accent:#D4AF37; --wiki:#1B4D6D; --project:#B87333; --memory:#D4AF37; --skill:#E0A17A; --meeting:#CD7F32; --line:rgba(244,233,209,.18); --line-strong:rgba(244,233,209,.35); }
+body { font-size:16px; }
+#graph { background:radial-gradient(ellipse at 50% 40%,#10244D,#0E132B 70%); }
+button, input { font-size:16px; }
+.small-text, .mono, kbd { font-size:16px; }
+:focus-visible { outline:3px solid #D4AF37; outline-offset:3px; }
+@media (prefers-reduced-motion:reduce) { *, *::before, *::after { animation-duration:.01ms!important; transition-duration:.01ms!important; } }

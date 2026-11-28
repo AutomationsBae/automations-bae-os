@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="380" viewBox="0 0 1400 380" role="img" aria-labelledby="title desc">
+<title id="title">Automations Bae OS</title><desc id="desc">Build a business that runs without you. Automated Money.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#0E132B"/><stop offset="1" stop-color="#10244D"/></linearGradient><linearGradient id="metal"><stop stop-color="#B87333"/><stop offset="1" stop-color="#D4AF37"/></linearGradient></defs>
+<rect width="1400" height="380" rx="24" fill="url(#bg)"/><rect x="55" y="65" width="8" height="250" rx="4" fill="url(#metal)"/>
+<text x="94" y="115" fill="#D4AF37" font-family="Arial,sans-serif" font-size="24" letter-spacing="5">SYSTEMS. AUTOMATIONS. FREEDOM.</text>
+<text x="90" y="207" fill="#F4E9D1" font-family="Arial,sans-serif" font-size="76" font-weight="700">Automations Bae OS</text>
+<text x="94" y="266" fill="#F4E9D1" font-family="Arial,sans-serif" font-size="30">Build a business that runs without you.</text>
+<text x="94" y="319" fill="#D4AF37" font-family="Arial,sans-serif" font-size="26">Come get this Automated Money.</text>
+</svg>
